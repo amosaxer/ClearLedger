@@ -1,1 +1,3 @@
-placeholder
+export default function App() {
+  return <div>ClearLedger</div>
+}
