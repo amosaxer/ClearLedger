@@ -198,7 +198,6 @@ function App() {
     }
   }
 
-  const selectedNav = navigation.find(item => item.label === activeNav)
 
   return (
     <div className="app-shell">
